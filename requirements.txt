@@ -1,0 +1,22 @@
+# 基础依赖
+numpy
+opencv-python
+Pillow
+PySide6
+
+# 手写数字识别
+tensorflow
+
+# 人脸识别
+dlib-bin
+torch
+torchvision
+scikit-learn
+joblib
+
+# 车牌识别
+pyyaml
+matplotlib
+seaborn
+tqdm
+hyperlpr
